@@ -52,3 +52,9 @@ An AI assistant (Claude) produced the starter HTML, CSS, placeholder images and 
 
 ## Handover plan (domain, accounts and ownership)
 [The client owns all accounts and any domain. Say how ownership is transferred and who updates the site.]
+
+HOME PAGE
+<img width="1914" height="1006" alt="image" src="https://github.com/user-attachments/assets/29d779df-4239-4f18-b34b-3004aec30416" />
+
+
+
