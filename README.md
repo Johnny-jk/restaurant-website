@@ -8,7 +8,7 @@
 |------|------------|-----------------|------|
 |  John Korata |10341566  | Johnny-jk |Repository lead 
 |  Jeremiah Quarshie  |10341578 |Kofijeremiah3  |Content and client liaison
-|  Desmond Annor  | 10352440 | desmondannor26-art|HTML developer 1 
+| Desmond Annor| 10349661|desmondannor26-art|HTML developer 1 |
 |  |  |  | HTML developer 2 |
 |  |  |  | HTML developer 3 |
 |  |  |  | CSS developer 1 |
