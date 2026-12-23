@@ -1,12 +1,12 @@
-# [Restaurant name] Website (BCPC201 Group [n])
+# YANKODI RESTAURANT Website (BCPC201 Group [4])
 
 **Live site:** https://[account].github.io/[repository]/
-**Client:** [Name, contact person, what they do]
+**Client:** [YANKODI, they sale food]
 
 ## Team and roles
 | Name | Student ID | GitHub username | Role |
 |------|------------|-----------------|------|
-|  |  |  | Repository lead |
+|  John Korata |10341566  | Johnny-jk Repository lead |
 |  |  |  | Content and client liaison |
 |  |  |  | HTML developer 1 |
 |  |  |  | HTML developer 2 |
