@@ -6,7 +6,7 @@
 ## Team and roles
 | Name | Student ID | GitHub username | Role |
 |------|------------|-----------------|------|
-|  John Korata |10341566  | Johnny-jk Repository lead |
+|  John Korata |10341566  | Johnny-jk |Repository lead 
 |  |  |  | Content and client liaison |
 |  |  |  | HTML developer 1 |
 |  |  |  | HTML developer 2 |
