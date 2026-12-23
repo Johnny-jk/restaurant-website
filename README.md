@@ -56,5 +56,40 @@ An AI assistant (Claude) produced the starter HTML, CSS, placeholder images and 
 HOME PAGE
 <img width="1914" height="1006" alt="image" src="https://github.com/user-attachments/assets/29d779df-4239-4f18-b34b-3004aec30416" />
 
+<img width="1919" height="996" alt="image" src="https://github.com/user-attachments/assets/339059b1-0c97-4e1b-93ba-097854dcfe7a" />
+
+<img width="1895" height="1010" alt="image" src="https://github.com/user-attachments/assets/cec23b68-14c7-4233-aa62-ea4c73335b6f" />
+
+CONTACT PAGE
+<img width="1883" height="990" alt="image" src="https://github.com/user-attachments/assets/f4070924-8435-4e58-bb21-8f3ebb78c6c2" />
+
+<img width="1900" height="1023" alt="image" src="https://github.com/user-attachments/assets/e5501ef2-1b8b-4798-8df7-106b6dbd8d8d" />
+
+ABOUT US PAGE
+<img width="1896" height="1007" alt="image" src="https://github.com/user-attachments/assets/93c46a0a-6ef7-4d32-8a75-a2cd43c8024a" />
+
+<img width="1908" height="1014" alt="image" src="https://github.com/user-attachments/assets/45b15a6f-dc01-4243-a6ff-849423abf1f0" />
+
+404 PAGE
+<img width="1918" height="1015" alt="image" src="https://github.com/user-attachments/assets/46ebd69a-14cc-4a5c-a8d2-8822293f760a" />
+
+STYLE.CSS FILE
+<img width="1904" height="1019" alt="image" src="https://github.com/user-attachments/assets/fce15c09-9446-4548-a033-14991a55f771" />
+
+<img width="1893" height="998" alt="image" src="https://github.com/user-attachments/assets/b3fd3d83-0c17-41b9-807a-c4fc4a9a444e" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
