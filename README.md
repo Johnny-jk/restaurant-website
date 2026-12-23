@@ -1,6 +1,6 @@
 # YANKODI RESTAURANT Website (BCPC201 Group [4])
 
-**Live site:** https://[account].github.io/[repository]/
+**Live site:** https://johnny-jk.github.io/restaurant-website
 **Client:** [YANKODI, they sale food]
 
 ## Team and roles
@@ -26,10 +26,30 @@ Lighthouse mobile: Performance __ Accessibility __ Best Practices __ SEO __
 Home page size: __ KB
 
 ## Image sources and consent
-[Who took each photo and who gave permission]
+
+ 1.Jollof Rice-photo
+
+• Creative Commons (Free with attribution): Browse open-license Jollof photos on Wikimedia Commons, where photographers have explicitly granted public reuse rights.
+• Royalty-Free Stock (Commercial License): Available on iStock and Vecteezy.
+
+2.Fufu and Light Soup-photo
+
+• Creative Commons (Free with attribution): Browse open-license photos on Wikimedia Commons or the image featured on Wikipedia's Fufu page (click the image on the page to view its exact CC license and author credit).
+• Royalty-Free Stock (Commercial License): Available on Shutterstock.
+
+3.Waakye (Rice & Beans)-photo
+
+• Creative Commons (Free with attribution): Use the open-license images cataloged on Wikimedia Commons or directly from Wikipedia's Waakye page.
+• Royalty-Free Stock (Commercial License): Available on Shutterstock.
+
+4.Omo Tuo (Rice Balls) & Groundnut Soup
+
+• Creative Commons (Free with attribution): Use the open-license image from Wikipedia's Omo Tuo page or search Wikimedia Commons.
+• Royalty-Free Stock (Commercial License): Available on Shutterstock.
+
 
 ## AI assistance disclosure
-An AI assistant (Claude) produced the starter HTML, CSS, placeholder images and README outline. [Add what the team changed.]
+An AI assistant (Claude) produced the starter HTML, CSS, placeholder images and README outline. 
 
 ## Handover plan (domain, accounts and ownership)
 [The client owns all accounts and any domain. Say how ownership is transferred and who updates the site.]
