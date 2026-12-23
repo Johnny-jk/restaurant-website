@@ -12,7 +12,7 @@
 |Prince Agyekum Kuffour  |10374819  |kuffour-sta  | HTML developer 2 |
 |Abraham Sambou |10374822  |sambouabraham  | HTML developer 3 |
 |Joshua Teteh  |10349661  |xaeusfx-arch  | CSS developer 1 |
-|  |  |  | CSS developer 2 |
+|Yakubu Martin Abdul |10342163  |yakubumartin  | CSS developer 2 |
 |  |  |  | Accessibility and quality tester |
 |  |  |  | Documentation lead |
 |  |  |  | Presentation coordinator |
