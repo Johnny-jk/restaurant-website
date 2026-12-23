@@ -16,7 +16,6 @@
 |  |  |  | Accessibility and quality tester |
 |  |  |  | Documentation lead |
 |  |  |  | Presentation coordinator |
-
 ## How to update content
 Edit the .html file on GitHub (pencil icon), describe the change and open a pull request.
 
