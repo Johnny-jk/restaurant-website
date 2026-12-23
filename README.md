@@ -9,8 +9,8 @@
 |  John Korata |10341566  | Johnny-jk |Repository lead 
 |  Jeremiah Quarshie  |10341578 |Kofijeremiah3  |Content and client liaison
 | Desmond Annor| 10349661|desmondannor26-art|HTML developer 1 |
-|  |  |  | HTML developer 2 |
-|  |  |  | HTML developer 3 |
+|Prince Agyekum Kuffour  |10374819  |kuffour-sta  | HTML developer 2 |
+|Abraham Sambou |10374822  |sambouabraham  | HTML developer 3 |
 |  |  |  | CSS developer 1 |
 |  |  |  | CSS developer 2 |
 |  |  |  | Accessibility and quality tester |
