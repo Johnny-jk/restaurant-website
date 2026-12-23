@@ -1,0 +1,35 @@
+*, *::before, *::after { box-sizing: border-box; }
+:root { --brand: #7A1F1F; --accent: #9A6700; --ink: #1D1D1D; --paper: #FFFFFF; --radius: .5rem; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: var(--ink); background: var(--paper); }
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--brand); }
+.container { width: min(100% - 2rem, 70rem); margin-inline: auto; }
+
+/* Accessibility */
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 1rem; top: 1rem; background: var(--paper); padding: .5rem 1rem; z-index: 10; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+/* Header and navigation: for phones */
+.site-header { display: flex; flex-direction: column; gap: .5rem; padding: 1rem 0; border-bottom: 4px solid var(--brand); }
+.brand { margin: 0; color: var(--brand); font-size: 1.75rem; }
+nav ul { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; list-style: none; margin: 0; padding: 0; }
+nav a { font-weight: 600; padding: .5rem 0; display: inline-block; }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--accent); }
+
+.hero { padding: 1.5rem 0; }
+.button { display: inline-block; margin: 0 .5rem .5rem 0; background: var(--brand); color: #fff; padding: .75rem 1.25rem; border-radius: var(--radius); text-decoration: none; font-weight: 600; }
+
+/* Dish cards and menu list */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.card { border: 1px solid #DDD; border-radius: var(--radius); padding: 1rem; }
+.menu { list-style: none; padding: 0; max-width: 40rem; }
+.menu li { display: flex; justify-content: space-between; gap: 1rem; padding: .75rem 0; border-bottom: 1px dotted #777; }
+
+footer { border-top: 1px solid #DDD; margin-top: 2rem; padding: 1.5rem 0; font-size: .95rem; }
+
+/* Tablets and laptops */
+@media (min-width: 48rem) {
+  .site-header { flex-direction: row; justify-content: space-between; align-items: center; }
+  .brand { font-size: 2.25rem; }
+}
