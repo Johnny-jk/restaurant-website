@@ -13,8 +13,8 @@
 |Abraham Sambou |10374822  |sambouabraham  | HTML developer 3 |
 |Joshua Teteh  |10349661  |xaeusfx-arch  | CSS developer 1 |
 |Yakubu Martin Abdul |10342163  |yakubumartin  | CSS developer 2 |
-|  |  |  | Accessibility and quality tester |
-|  |  |  | Documentation lead |
+|Augustine Saah  |10358060  |augustinesaah62bit  | Accessibility and quality tester |
+|Hayford Sebastian  |10337572  |hayfordsebastian-ui  | Documentation lead |
 |  |  |  | Presentation coordinator |
 
 ## How to update content
